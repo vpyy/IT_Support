@@ -76,3 +76,14 @@
 | `show ip nat translations` | `R1` | Kiểm tra bảng ánh xạ chuyển đổi địa chỉ IP nội bộ (`Inside local`) sang IP ngoài (`Inside global`) và số port đang hoạt động. |
 | `show access-lists` | `R1` | Kiểm tra nội dung các dòng luật ACL và số lượng gói tin khớp (`matches`) bị chặn hoặc cho phép. |
 | `copy running-config startup-config` | `R1`, `SW1` | Lưu toàn bộ cấu hình đang chạy trên RAM vào bộ nhớ NVRAM để không bị mất khi khởi động lại thiết bị. |
+
+---
+
+## 4. Quy trình Chẩn đoán Lỗi Mạng 4 Tầng (4-Layer Troubleshooting)
+
+| Tầng kiểm tra | Câu lệnh trên PC (Windows CLI) | Câu lệnh trên Switch / Router (Cisco IOS) | Mục đích chẩn đoán |
+| :--- | :--- | :--- | :--- |
+| **1. Cáp & Cổng (Layer 1–2)** | Kiểm tra biểu tượng kết nối mạng | `show ip interface brief`<br>`show vlan brief`<br>`show interfaces trunk` | Xem cổng có bị `administratively down` không, cổng Access đã gán đúng VLAN chưa và Trunk có cho phép VLAN đi qua không. |
+| **2. Địa chỉ IP & Subnet (Layer 3)** | `ipconfig /all`<br>`ipconfig /release` & `ipconfig /renew`<br>`arp -a` | `show ip dhcp binding`<br>`show running-config` | Kiểm tra PC có bị lỗi APIPA (`169.254.x.x`), sai Subnet Mask, trùng IP/MAC (`arp -a`) hoặc DHCP Pool trên Router có bị thiếu không. |
+| **3. Định tuyến & Gateway (Layer 3)** | `ping <Default-Gateway>`<br>`tracert 8.8.8.8` | `show ip route`<br>`show ip nat translations`<br>`show access-lists` | Xác định gói tin có tới được Gateway không, có bị ACL chặn nhầm hoặc thiếu chiều `ip nat outside` khi ra Internet không. |
+| **4. Phân giải tên miền (Layer 7)** | `nslookup google.com`<br>`ping google.com` | `show running-config` (mục `dns-server`) | Phân biệt lỗi mất mạng hoàn toàn (ping IP cũng rớt) với lỗi sai máy chủ DNS (ping IP được nhưng ping tên miền thất bại). |
