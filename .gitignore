@@ -1,0 +1,10 @@
+*.iso
+*.vmdk
+*.vmem
+*.vmsd
+*.vmx
+*.ova
+*.ovf
+*.key
+*.pem
+01-network/mean.txt
