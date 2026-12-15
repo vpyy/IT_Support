@@ -8,3 +8,6 @@
 *.key
 *.pem
 01-network/mean.txt
+LabSecrets/
+initial-passwords-*.csv
+users-test.csv

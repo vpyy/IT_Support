@@ -1,0 +1,65 @@
+﻿2026-12-15 03:47:54 | INFO  | LAB\Administrator | START onboarding | csv=C:\AD-Lab\data\users-test.csv | rows=3
+2026-12-15 03:47:54 | OK    | LAB\Administrator | Created group GG-Accounting in OU=Accounting,DC=lab,DC=local
+2026-12-15 03:47:54 | OK    | LAB\Administrator | Created share \\DC01\Accounting -> C:\Shares\Departments\Accounting
+2026-12-15 03:47:54 | OK    | LAB\Administrator | CREATED an.nguyen | OU=OU=Accounting,DC=lab,DC=local | group=GG-Accounting | home=C:\Shares\Home\an.nguyen
+2026-12-15 03:47:54 | OK    | LAB\Administrator | CREATED binh.tran | OU=OU=Accounting,DC=lab,DC=local | group=GG-Accounting | home=C:\Shares\Home\binh.tran
+2026-12-15 03:47:54 | OK    | LAB\Administrator | CREATED chi.le | OU=OU=Accounting,DC=lab,DC=local | group=GG-Accounting | home=C:\Shares\Home\chi.le
+2026-12-15 03:47:54 | INFO  | LAB\Administrator | SUMMARY created=3 skipped=0 failed=0
+2026-12-15 03:49:31 | INFO  | LAB\Administrator | START onboarding | csv=C:\AD-Lab\data\users-sample.csv | rows=50
+2026-12-15 03:49:31 | SKIP  | LAB\Administrator | an.nguyen already exists
+2026-12-15 03:49:31 | SKIP  | LAB\Administrator | binh.tran already exists
+2026-12-15 03:49:31 | SKIP  | LAB\Administrator | chi.le already exists
+2026-12-15 03:49:31 | OK    | LAB\Administrator | CREATED dung.pham | OU=OU=Accounting,DC=lab,DC=local | group=GG-Accounting | home=C:\Shares\Home\dung.pham
+2026-12-15 03:49:31 | OK    | LAB\Administrator | CREATED giang.hoang | OU=OU=Accounting,DC=lab,DC=local | group=GG-Accounting | home=C:\Shares\Home\giang.hoang
+2026-12-15 03:49:31 | OK    | LAB\Administrator | CREATED hai.huynh | OU=OU=Accounting,DC=lab,DC=local | group=GG-Accounting | home=C:\Shares\Home\hai.huynh
+2026-12-15 03:49:31 | OK    | LAB\Administrator | CREATED hanh.vo | OU=OU=Accounting,DC=lab,DC=local | group=GG-Accounting | home=C:\Shares\Home\hanh.vo
+2026-12-15 03:49:31 | OK    | LAB\Administrator | CREATED hieu.dang | OU=OU=Accounting,DC=lab,DC=local | group=GG-Accounting | home=C:\Shares\Home\hieu.dang
+2026-12-15 03:49:31 | OK    | LAB\Administrator | CREATED hoa.bui | OU=OU=Accounting,DC=lab,DC=local | group=GG-Accounting | home=C:\Shares\Home\hoa.bui
+2026-12-15 03:49:31 | OK    | LAB\Administrator | CREATED hung.do | OU=OU=Accounting,DC=lab,DC=local | group=GG-Accounting | home=C:\Shares\Home\hung.do
+2026-12-15 03:49:31 | OK    | LAB\Administrator | CREATED khanh.nguyen | OU=OU=Accounting,DC=lab,DC=local | group=GG-Accounting | home=C:\Shares\Home\khanh.nguyen
+2026-12-15 03:49:32 | OK    | LAB\Administrator | CREATED lan.tran | OU=OU=Accounting,DC=lab,DC=local | group=GG-Accounting | home=C:\Shares\Home\lan.tran
+2026-12-15 03:49:32 | OK    | LAB\Administrator | Created group GG-HR in OU=HR,DC=lab,DC=local
+2026-12-15 03:49:32 | OK    | LAB\Administrator | Created share \\DC01\HR -> C:\Shares\Departments\HR
+2026-12-15 03:49:32 | OK    | LAB\Administrator | CREATED linh.le | OU=OU=HR,DC=lab,DC=local | group=GG-HR | home=C:\Shares\Home\linh.le
+2026-12-15 03:49:32 | OK    | LAB\Administrator | CREATED long.pham | OU=OU=HR,DC=lab,DC=local | group=GG-HR | home=C:\Shares\Home\long.pham
+2026-12-15 03:49:32 | OK    | LAB\Administrator | CREATED mai.hoang | OU=OU=HR,DC=lab,DC=local | group=GG-HR | home=C:\Shares\Home\mai.hoang
+2026-12-15 03:49:32 | OK    | LAB\Administrator | CREATED minh.huynh | OU=OU=HR,DC=lab,DC=local | group=GG-HR | home=C:\Shares\Home\minh.huynh
+2026-12-15 03:49:32 | OK    | LAB\Administrator | CREATED nam.vo | OU=OU=HR,DC=lab,DC=local | group=GG-HR | home=C:\Shares\Home\nam.vo
+2026-12-15 03:49:32 | OK    | LAB\Administrator | CREATED ngoc.dang | OU=OU=HR,DC=lab,DC=local | group=GG-HR | home=C:\Shares\Home\ngoc.dang
+2026-12-15 03:49:32 | OK    | LAB\Administrator | CREATED phuong.bui | OU=OU=HR,DC=lab,DC=local | group=GG-HR | home=C:\Shares\Home\phuong.bui
+2026-12-15 03:49:32 | OK    | LAB\Administrator | CREATED quang.do | OU=OU=HR,DC=lab,DC=local | group=GG-HR | home=C:\Shares\Home\quang.do
+2026-12-15 03:49:32 | OK    | LAB\Administrator | CREATED son.nguyen | OU=OU=HR,DC=lab,DC=local | group=GG-HR | home=C:\Shares\Home\son.nguyen
+2026-12-15 03:49:32 | OK    | LAB\Administrator | CREATED thao.tran | OU=OU=HR,DC=lab,DC=local | group=GG-HR | home=C:\Shares\Home\thao.tran
+2026-12-15 03:49:32 | OK    | LAB\Administrator | Created group GG-IT in OU=IT,DC=lab,DC=local
+2026-12-15 03:49:32 | OK    | LAB\Administrator | Created share \\DC01\IT -> C:\Shares\Departments\IT
+2026-12-15 03:49:33 | OK    | LAB\Administrator | CREATED trang.le | OU=OU=IT,DC=lab,DC=local | group=GG-IT | home=C:\Shares\Home\trang.le
+2026-12-15 03:49:33 | OK    | LAB\Administrator | CREATED tuan.pham | OU=OU=IT,DC=lab,DC=local | group=GG-IT | home=C:\Shares\Home\tuan.pham
+2026-12-15 03:49:33 | OK    | LAB\Administrator | CREATED vy.hoang | OU=OU=IT,DC=lab,DC=local | group=GG-IT | home=C:\Shares\Home\vy.hoang
+2026-12-15 03:49:33 | OK    | LAB\Administrator | CREATED an.huynh | OU=OU=IT,DC=lab,DC=local | group=GG-IT | home=C:\Shares\Home\an.huynh
+2026-12-15 03:49:33 | OK    | LAB\Administrator | CREATED binh.vo | OU=OU=IT,DC=lab,DC=local | group=GG-IT | home=C:\Shares\Home\binh.vo
+2026-12-15 03:49:33 | OK    | LAB\Administrator | CREATED chi.dang | OU=OU=IT,DC=lab,DC=local | group=GG-IT | home=C:\Shares\Home\chi.dang
+2026-12-15 03:49:33 | OK    | LAB\Administrator | CREATED dung.bui | OU=OU=IT,DC=lab,DC=local | group=GG-IT | home=C:\Shares\Home\dung.bui
+2026-12-15 03:49:33 | OK    | LAB\Administrator | CREATED giang.do | OU=OU=IT,DC=lab,DC=local | group=GG-IT | home=C:\Shares\Home\giang.do
+2026-12-15 03:49:33 | OK    | LAB\Administrator | CREATED hai.nguyen | OU=OU=IT,DC=lab,DC=local | group=GG-IT | home=C:\Shares\Home\hai.nguyen
+2026-12-15 03:49:33 | OK    | LAB\Administrator | CREATED hanh.tran | OU=OU=IT,DC=lab,DC=local | group=GG-IT | home=C:\Shares\Home\hanh.tran
+2026-12-15 03:49:33 | OK    | LAB\Administrator | CREATED hieu.le | OU=OU=IT,DC=lab,DC=local | group=GG-IT | home=C:\Shares\Home\hieu.le
+2026-12-15 03:49:33 | OK    | LAB\Administrator | CREATED hoa.pham | OU=OU=IT,DC=lab,DC=local | group=GG-IT | home=C:\Shares\Home\hoa.pham
+2026-12-15 03:49:33 | OK    | LAB\Administrator | Created group GG-Reception in OU=Reception,DC=lab,DC=local
+2026-12-15 03:49:33 | OK    | LAB\Administrator | Created share \\DC01\Reception -> C:\Shares\Departments\Reception
+2026-12-15 03:49:34 | OK    | LAB\Administrator | CREATED hung.hoang | OU=OU=Reception,DC=lab,DC=local | group=GG-Reception | home=C:\Shares\Home\hung.hoang
+2026-12-15 03:49:34 | OK    | LAB\Administrator | CREATED khanh.huynh | OU=OU=Reception,DC=lab,DC=local | group=GG-Reception | home=C:\Shares\Home\khanh.huynh
+2026-12-15 03:49:34 | OK    | LAB\Administrator | CREATED lan.vo | OU=OU=Reception,DC=lab,DC=local | group=GG-Reception | home=C:\Shares\Home\lan.vo
+2026-12-15 03:49:34 | OK    | LAB\Administrator | CREATED linh.dang | OU=OU=Reception,DC=lab,DC=local | group=GG-Reception | home=C:\Shares\Home\linh.dang
+2026-12-15 03:49:34 | OK    | LAB\Administrator | CREATED long.bui | OU=OU=Reception,DC=lab,DC=local | group=GG-Reception | home=C:\Shares\Home\long.bui
+2026-12-15 03:49:34 | OK    | LAB\Administrator | CREATED mai.do | OU=OU=Reception,DC=lab,DC=local | group=GG-Reception | home=C:\Shares\Home\mai.do
+2026-12-15 03:49:34 | OK    | LAB\Administrator | CREATED minh.nguyen | OU=OU=Reception,DC=lab,DC=local | group=GG-Reception | home=C:\Shares\Home\minh.nguyen
+2026-12-15 03:49:34 | OK    | LAB\Administrator | CREATED nam.tran | OU=OU=Reception,DC=lab,DC=local | group=GG-Reception | home=C:\Shares\Home\nam.tran
+2026-12-15 03:49:34 | OK    | LAB\Administrator | CREATED ngoc.le | OU=OU=Reception,DC=lab,DC=local | group=GG-Reception | home=C:\Shares\Home\ngoc.le
+2026-12-15 03:49:34 | OK    | LAB\Administrator | CREATED phuong.pham | OU=OU=Reception,DC=lab,DC=local | group=GG-Reception | home=C:\Shares\Home\phuong.pham
+2026-12-15 03:49:34 | OK    | LAB\Administrator | CREATED quang.hoang | OU=OU=Reception,DC=lab,DC=local | group=GG-Reception | home=C:\Shares\Home\quang.hoang
+2026-12-15 03:49:34 | OK    | LAB\Administrator | CREATED son.huynh | OU=OU=Reception,DC=lab,DC=local | group=GG-Reception | home=C:\Shares\Home\son.huynh
+2026-12-15 03:49:35 | OK    | LAB\Administrator | CREATED thao.vo | OU=OU=Reception,DC=lab,DC=local | group=GG-Reception | home=C:\Shares\Home\thao.vo
+2026-12-15 03:49:35 | OK    | LAB\Administrator | CREATED trang.dang | OU=OU=Reception,DC=lab,DC=local | group=GG-Reception | home=C:\Shares\Home\trang.dang
+2026-12-15 03:49:35 | OK    | LAB\Administrator | CREATED tuan.bui | OU=OU=Reception,DC=lab,DC=local | group=GG-Reception | home=C:\Shares\Home\tuan.bui
+2026-12-15 03:49:35 | OK    | LAB\Administrator | CREATED vy.do | OU=OU=Reception,DC=lab,DC=local | group=GG-Reception | home=C:\Shares\Home\vy.do
+2026-12-15 03:49:35 | INFO  | LAB\Administrator | SUMMARY created=47 skipped=3 failed=0

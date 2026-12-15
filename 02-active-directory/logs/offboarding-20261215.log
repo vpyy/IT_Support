@@ -1,0 +1,10 @@
+﻿2026-12-15 03:56:48 | INFO  | LAB\Administrator | START offboarding | users=an.nguyen,linh.le,trang.le | requestedBy=HR - Test Manager | reason=Resigned (lab test)
+2026-12-15 03:56:48 | OK    | LAB\Administrator | OFFBOARDED an.nguyen | from=OU=Accounting,DC=lab,DC=local | groups removed=GG-Accounting | requestedBy=HR - Test Manager
+2026-12-15 03:56:48 | OK    | LAB\Administrator | OFFBOARDED linh.le | from=OU=HR,DC=lab,DC=local | groups removed=GG-HR | requestedBy=HR - Test Manager
+2026-12-15 03:56:48 | OK    | LAB\Administrator | OFFBOARDED trang.le | from=OU=IT,DC=lab,DC=local | groups removed=GG-IT | requestedBy=HR - Test Manager
+2026-12-15 03:56:48 | INFO  | LAB\Administrator | SUMMARY offboarded=3 skipped=0 failed=0
+2026-12-15 03:57:03 | INFO  | LAB\Administrator | START offboarding | users=an.nguyen,linh.le,trang.le | requestedBy=HR - Test Manager | reason=Resigned (lab test)
+2026-12-15 03:57:03 | SKIP  | LAB\Administrator | an.nguyen is already offboarded
+2026-12-15 03:57:03 | SKIP  | LAB\Administrator | linh.le is already offboarded
+2026-12-15 03:57:03 | SKIP  | LAB\Administrator | trang.le is already offboarded
+2026-12-15 03:57:03 | INFO  | LAB\Administrator | SUMMARY offboarded=0 skipped=3 failed=0
