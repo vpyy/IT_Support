@@ -1,0 +1,1 @@
+Máy in báo Error - Printing do cấu hình nhầm cổng LPT1: → chuyển lại đúng cổng FILE: (hoặc Standard TCP/IP Port trong thực tế) và hủy lệnh lỗi.

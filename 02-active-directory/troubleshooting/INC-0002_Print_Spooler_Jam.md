@@ -1,0 +1,1 @@
+Hàng đợi PRN-RECEPTION bị treo nhiều lệnh in cũ → dừng Spooler, xóa file tạm trong C:\Windows\System32\spool\PRINTERS\, khởi động lại Spooler.
